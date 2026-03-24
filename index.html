@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Untuk Fauzan ❤️</title>
+  <style>
+    body {
+      background: linear-gradient(pink, white);
+      text-align: center;
+      font-family: Arial;
+    }
+    h1 {
+      color: red;
+      margin-top: 50px;
+    }
+    .love {
+      font-size: 60px;
+      animation: gerak 1s infinite alternate;
+    }
+    @keyframes gerak {
+      from { transform: scale(1); }
+      to { transform: scale(1.4); }
+    }
+    button {
+      padding: 10px 20px;
+      margin: 10px;
+      background: red;
+      color: white;
+      border: none;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>Hai Fauzan ❤️</h1>
+<p>Aku ada sesuatu buat kamu...</p>
+
+<div class="love">💖</div>
+
+<p id="pesan"></p>
+
+<button onclick="tampil()">Klik Disini</button>
+
+<script>
+function tampil() {
+  document.getElementById("pesan").innerHTML = "Aku suka kamu Fauzan 😳❤️";
+}
+</script>
+
+</body>
+</html>
